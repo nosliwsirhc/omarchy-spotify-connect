@@ -99,6 +99,12 @@ omarchy plugin validate .
 omarchy agent look plugin . --set previewAuth=ok --set previewPlaying=true --set 'previewTitle=Track Name' --set 'previewArtist=Artist'
 ```
 
+## Updates & contributing
+
+I use this plugin daily on my own machine — whenever I make improvements locally, I push them here so you can pull them anytime with `omarchy plugin update chriswilson.spotify`.
+
+Feel free to fork it, tweak it, borrow pieces, open issues, or submit pull requests — do whatever you want with it under the MIT license.
+
 ## License
 
 [MIT](LICENSE)

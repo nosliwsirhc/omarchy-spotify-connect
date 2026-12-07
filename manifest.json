@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "chriswilson.spotify",
+  "name": "Spotify Connect",
+  "version": "1.0.0",
+  "author": "chriswilson",
+  "license": "MIT",
+  "description": "Now playing and Spotify Connect playback controls via the Spotify Web API.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Spotify Connect",
+    "description": "Spotify Web API now-playing, album art, and Connect device switcher",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin",
+    "defaults": {
+      "autoRefresh": true,
+      "pollIntervalSec": 5,
+      "maxLabelWidth": 240,
+      "hideWhenIdle": false
+    },
+    "schema": [
+      {
+        "key": "autoRefresh",
+        "type": "boolean",
+        "label": "Background polling",
+        "defaultValue": true
+      },
+      {
+        "key": "pollIntervalSec",
+        "type": "integer",
+        "label": "Poll interval (seconds)",
+        "min": 3,
+        "max": 30,
+        "step": 1,
+        "defaultValue": 5
+      },
+      {
+        "key": "maxLabelWidth",
+        "type": "integer",
+        "label": "Max bar label width",
+        "min": 80,
+        "max": 360,
+        "step": 10,
+        "defaultValue": 240
+      },
+      {
+        "key": "hideWhenIdle",
+        "type": "boolean",
+        "label": "Hide when nothing is playing",
+        "defaultValue": false
+      }
+    ]
+  }
+}
